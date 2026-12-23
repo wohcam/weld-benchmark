@@ -1,0 +1,36 @@
+{
+  "bidiff": {
+    "repository": "https://github.com/divvun/bidiff.git",
+    "revision": "1447c610101c53b48e56d5414fdf69d90bc74e91"
+  },
+  "xdelta3": {
+    "repository": "https://github.com/jmacd/xdelta.git",
+    "revision": "ea1ecfb50afc333a5f446ee7cf1cf697fd03ff2a",
+    "blake3_revision": "93a431c78a52d7ccf0f366f106467f5070e6075e",
+    "xz_revision": "9d0743bb9629e8a55ea7b1b40b981514a1f68408"
+  },
+  "bsdiff4": {
+    "package": "bsdiff4==1.4.4"
+  },
+  "qbdiff": {
+    "repository": "https://github.com/iczelia/qbdiff.git",
+    "revision": "79bbf58a4deab3cdbfd26887ab47c9ed8d3c503d"
+  },
+  "courgette": {
+    "repository": "https://github.com/geanix/courgette.git",
+    "revision": "046d241ea9a852618bb181432fe9edbb69bdd7e8"
+  },
+  "hdiffpatch": {
+    "repository": "https://github.com/sisong/HDiffPatch.git",
+    "revision": "3b9dca715ca492873bf2c49e22e5d5b7d2a78620",
+    "build": "vcpkg overlay port ports/hdiffpatch"
+  },
+  "lzma": {
+    "repository": "https://github.com/sisong/lzma.git",
+    "revision": "44809544b95bbf2dccec75d954657ff76fc349ff"
+  },
+  "zstd": {
+    "version": "1.6.0",
+    "build": "vcpkg zstd[tools], pinned by the builtin-baseline in vcpkg.json"
+  }
+}

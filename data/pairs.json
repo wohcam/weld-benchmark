@@ -1,0 +1,184 @@
+{
+  "pairs": [
+    {
+      "name": "notepad++",
+      "kind": "pe",
+      "note": "MSVC C++ program, patch release",
+      "old": {
+        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.6.8/npp.8.6.8.portable.x64.zip",
+        "sha256": "5ffda6b66e438e585bbc13f8b7e15801419efd76aedcafd6f221822198b85b32",
+        "member": "notepad++.exe"
+      },
+      "new": {
+        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.6.9/npp.8.6.9.portable.x64.zip",
+        "sha256": "c1478faf2a2ec8c78c9d92b22445d53027c85d142165015cf9ed0aca80b13679",
+        "member": "notepad++.exe"
+      }
+    },
+    {
+      "name": "node",
+      "kind": "pe",
+      "note": "MSVC C++ program over 50 MB, minor release",
+      "old": {
+        "url": "https://nodejs.org/dist/v22.11.0/node-v22.11.0-win-x64.zip",
+        "sha256": "905373a059aecaf7f48c1ce10ffbd5334457ca00f678747f19db5ea7d256c236",
+        "member": "node-v22.11.0-win-x64/node.exe"
+      },
+      "new": {
+        "url": "https://nodejs.org/dist/v22.12.0/node-v22.12.0-win-x64.zip",
+        "sha256": "2b8f2256382f97ad51e29ff71f702961af466c4616393f767455501e6aece9b8",
+        "member": "node-v22.12.0-win-x64/node.exe"
+      }
+    },
+    {
+      "name": "cmake.exe",
+      "kind": "pe",
+      "note": "MSVC C++ program, patch release",
+      "old": {
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.4/cmake-3.30.4-windows-x86_64.zip",
+        "sha256": "cd7363aab96a33237b8913024201863ed218000a0535f3bc9cc6519325416dee",
+        "member": "cmake-3.30.4-windows-x86_64/bin/cmake.exe"
+      },
+      "new": {
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.5/cmake-3.30.5-windows-x86_64.zip",
+        "sha256": "5ab6e1faf20256ee4f04886597e8b6c3b1bd1297b58a68a58511af013710004b",
+        "member": "cmake-3.30.5-windows-x86_64/bin/cmake.exe"
+      }
+    },
+    {
+      "name": "python312.dll",
+      "kind": "pe",
+      "note": "MSVC C library, patch release",
+      "old": {
+        "url": "https://www.python.org/ftp/python/3.12.7/python-3.12.7-embed-amd64.zip",
+        "sha256": "0d57bb6cb078b74d23dbfe91f77d6780d45bed328911609f1f7ee2ba1606bf44",
+        "member": "python312.dll"
+      },
+      "new": {
+        "url": "https://www.python.org/ftp/python/3.12.8/python-3.12.8-embed-amd64.zip",
+        "sha256": "8d3f33be9eb810f23c102f08475af2854e50484b8e4e06275e937be61ce3d2fb",
+        "member": "python312.dll"
+      }
+    },
+    {
+      "name": "rg",
+      "kind": "elf",
+      "note": "ripgrep, static musl build, patch release",
+      "old": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/14.1.0/ripgrep-14.1.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "f84757b07f425fe5cf11d87df6644691c644a5cd2348a2c670894272999d3ba7",
+        "member": "ripgrep-14.1.0-x86_64-unknown-linux-musl/rg"
+      },
+      "new": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/14.1.1/ripgrep-14.1.1-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
+        "member": "ripgrep-14.1.1-x86_64-unknown-linux-musl/rg"
+      }
+    },
+    {
+      "name": "ninja",
+      "kind": "elf",
+      "note": "patch release",
+      "old": {
+        "url": "https://github.com/ninja-build/ninja/releases/download/v1.12.0/ninja-linux.zip",
+        "sha256": "ddc96efa3c7c9d41de733d15e2eda07a8a212555cb43f35d727e080d2ca687ab",
+        "member": "ninja"
+      },
+      "new": {
+        "url": "https://github.com/ninja-build/ninja/releases/download/v1.12.1/ninja-linux.zip",
+        "sha256": "6f98805688d19672bd699fbbfa2c2cf0fc054ac3df1f0e6a47664d963d530255",
+        "member": "ninja"
+      }
+    },
+    {
+      "name": "cmake",
+      "kind": "elf",
+      "note": "patch release",
+      "old": {
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.4/cmake-3.30.4-linux-x86_64.tar.gz",
+        "sha256": "c959e6d15714f798424960cd296632634f3ef57c2712559a7945170f0bcad205",
+        "member": "cmake-3.30.4-linux-x86_64/bin/cmake"
+      },
+      "new": {
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.5/cmake-3.30.5-linux-x86_64.tar.gz",
+        "sha256": "f747d9b23e1a252a8beafb4ed2bc2ddf78cff7f04a8e4de19f4ff88e9b51dc9d",
+        "member": "cmake-3.30.5-linux-x86_64/bin/cmake"
+      }
+    },
+    {
+      "name": "node-linux",
+      "kind": "elf",
+      "note": "Node.js linux-x64, GCC C++ program over 100 MB, minor release (the PE pair's versions)",
+      "old": {
+        "url": "https://nodejs.org/dist/v22.11.0/node-v22.11.0-linux-x64.tar.xz",
+        "sha256": "83bf07dd343002a26211cf1fcd46a9d9534219aad42ee02847816940bf610a72",
+        "member": "node-v22.11.0-linux-x64/bin/node"
+      },
+      "new": {
+        "url": "https://nodejs.org/dist/v22.12.0/node-v22.12.0-linux-x64.tar.xz",
+        "sha256": "22982235e1b71fa8850f82edd09cdae7e3f32df1764a9ec298c72d25ef2c164f",
+        "member": "node-v22.12.0-linux-x64/bin/node"
+      }
+    },
+    {
+      "name": "gh",
+      "kind": "elf",
+      "note": "GitHub CLI, Go program, patch release",
+      "old": {
+        "url": "https://github.com/cli/cli/releases/download/v2.63.1/gh_2.63.1_linux_amd64.tar.gz",
+        "sha256": "09678eb6e5d14f18de1ee09c37b76e60c0ac1b968f5728f70e1bcb5367af01cd",
+        "member": "gh_2.63.1_linux_amd64/bin/gh"
+      },
+      "new": {
+        "url": "https://github.com/cli/cli/releases/download/v2.63.2/gh_2.63.2_linux_amd64.tar.gz",
+        "sha256": "912fdb1ca29cb005fb746fc5d2b787a289078923a29d0f9ec19a0b00272ded00",
+        "member": "gh_2.63.2_linux_amd64/bin/gh"
+      }
+    },
+    {
+      "name": "libpython",
+      "kind": "elf",
+      "note": "CPython 3.12 shared library (stripped), GCC C, patch release (python312.dll's versions)",
+      "old": {
+        "url": "https://github.com/indygreg/python-build-standalone/releases/download/20241016/cpython-3.12.7%2B20241016-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+        "sha256": "3a4d53a7ba3916c0c1f35cbbe57068e2571b138389f29cf5c35367fec8f4c617",
+        "member": "python/lib/libpython3.12.so.1.0"
+      },
+      "new": {
+        "url": "https://github.com/indygreg/python-build-standalone/releases/download/20241206/cpython-3.12.8%2B20241206-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+        "sha256": "a19f6765df233ec3943c5e975c104a2ffd60ba1258cb038d7d6b8208308921c0",
+        "member": "python/lib/libpython3.12.so.1.0"
+      }
+    },
+    {
+      "name": "sqlite3.c",
+      "kind": "text",
+      "note": "SQLite amalgamation, large C source",
+      "old": {
+        "url": "https://www.sqlite.org/2024/sqlite-amalgamation-3460000.zip",
+        "sha256": "712a7d09d2a22652fb06a49af516e051979a3984adb067da86760e60ed51a7f5",
+        "member": "sqlite-amalgamation-3460000/sqlite3.c"
+      },
+      "new": {
+        "url": "https://www.sqlite.org/2024/sqlite-amalgamation-3460100.zip",
+        "sha256": "77823cb110929c2bcb0f5d48e4833b5c59a8a6e40cdea3936b99e199dbbe5784",
+        "member": "sqlite-amalgamation-3460100/sqlite3.c"
+      }
+    },
+    {
+      "name": "zstd.tar",
+      "kind": "archive",
+      "note": "uncompressed source tarball",
+      "old": {
+        "url": "https://github.com/facebook/zstd/releases/download/v1.5.5/zstd-1.5.5.tar.gz",
+        "sha256": "9c4396cc829cfae319a6e2615202e82aad41372073482fce286fac78646d3ee4",
+        "gunzip": true
+      },
+      "new": {
+        "url": "https://github.com/facebook/zstd/releases/download/v1.5.6/zstd-1.5.6.tar.gz",
+        "sha256": "8c29e06cf42aacc1eafc4077ae2ec6c6fcb96a626157e0593d5e82a34fd403c1",
+        "gunzip": true
+      }
+    }
+  ]
+}

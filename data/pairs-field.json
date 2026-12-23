@@ -1,0 +1,326 @@
+{
+  "pairs": [
+    {
+      "name": "linux-6.6-6.7",
+      "kind": "tar",
+      "note": "Linux kernel source tarballs, as zstd's --patch-from benchmarks use",
+      "old": {
+        "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.tar.xz",
+        "decompress": true,
+        "sha256": "d926a06c63dd8ac7df3f86ee1ffc2ce2a3b81a2d168484e76b5b389aba8e56d0"
+      },
+      "new": {
+        "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.7.tar.xz",
+        "decompress": true,
+        "sha256": "ef31144a2576d080d8c31698e83ec9f66bf97c677fa2aaf0d5bbb9f3345b1069"
+      }
+    },
+    {
+      "name": "llvm-9.0.0-9.0.1",
+      "kind": "tar",
+      "note": "LLVM source tarballs, as zstd's --patch-from release notes use",
+      "old": {
+        "url": "https://releases.llvm.org/9.0.0/llvm-9.0.0.src.tar.xz",
+        "decompress": true,
+        "sha256": "d6a0565cf21f22e9b4353b2eb92622e8365000a9e90a16b09b56f8157eabfe84"
+      },
+      "new": {
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-9.0.1/llvm-9.0.1.src.tar.xz",
+        "decompress": true,
+        "sha256": "00a1ee1f389f81e9979f3a640a01c431b3021de0d42278f6508391a2f0b81c9a"
+      }
+    },
+    {
+      "name": "wordpress-5.3.1-5.3.2",
+      "kind": "tar",
+      "note": "WordPress tarballs, as zstd's --patch-from release notes use",
+      "old": {
+        "url": "https://wordpress.org/wordpress-5.3.1.tar.gz",
+        "decompress": true,
+        "sha256": "d8169a4ea405eddf2c161b7a267e05cdfbe6582e626fba3a357bdca476cf0e62"
+      },
+      "new": {
+        "url": "https://wordpress.org/wordpress-5.3.2.tar.gz",
+        "decompress": true,
+        "sha256": "e186687e82a154da187dce888c016284e2afe9eb3088e3f365db811e06910167"
+      }
+    },
+    {
+      "name": "zstd-1.4.2-1.4.3",
+      "kind": "tar",
+      "note": "zstd source tarballs, as zstd's --patch-from release notes use",
+      "old": {
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.2/zstd-1.4.2.tar.gz",
+        "decompress": true,
+        "sha256": "12730983b521f9a604c6789140fcb94fadf9a3ca99199765e33c56eb65b643c9"
+      },
+      "new": {
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.3/zstd-1.4.3.tar.gz",
+        "decompress": true,
+        "sha256": "e88ec8d420ff228610b77fba4fbf22b9f8b9d3f223a40ef59c9c075fcdad5767"
+      }
+    },
+    {
+      "name": "wine-4.18-4.19",
+      "kind": "tar",
+      "note": "Wine source tarballs, as bidiff's benchmark uses",
+      "old": {
+        "url": "https://dl.winehq.org/wine/source/4.x/wine-4.18.tar.xz",
+        "decompress": true,
+        "sha256": "d10b0550215f789655a1c67db91a8afc0b4284416bae1869396f06e2db360e32"
+      },
+      "new": {
+        "url": "https://dl.winehq.org/wine/source/4.x/wine-4.19.tar.xz",
+        "decompress": true,
+        "sha256": "361abeebb676c65acafdb2bcdc96a7fbd2a7bc8689f7bebbcca97d8ca069ce20"
+      }
+    },
+    {
+      "name": "firefox-71b11-71b12",
+      "kind": "tar",
+      "note": "Firefox Linux tarballs, as bidiff's benchmark uses",
+      "old": {
+        "url": "https://archive.mozilla.org/pub/firefox/releases/71.0b11/linux-x86_64/en-US/firefox-71.0b11.tar.bz2",
+        "decompress": true,
+        "sha256": "21cabefb4cbea04b7efe174786357cf77414cadc8a5a7a5bf35066ec32686dc9"
+      },
+      "new": {
+        "url": "https://archive.mozilla.org/pub/firefox/releases/71.0b12/linux-x86_64/en-US/firefox-71.0b12.tar.bz2",
+        "decompress": true,
+        "sha256": "b4c356453d5d1ce770315683d18a77f9888b39470fe08cd77660f9ca061b769b"
+      }
+    },
+    {
+      "name": "chrome-linux-120",
+      "kind": "elf",
+      "note": "Chrome's Linux binary, as bidiff's benchmark uses (Chrome for Testing builds)",
+      "old": {
+        "url": "https://storage.googleapis.com/chrome-for-testing-public/120.0.6099.71/linux64/chrome-linux64.zip",
+        "member": "chrome-linux64/chrome",
+        "sha256": "c7b6a8f613ac415bc3c2ae882bb3074ef743207e8ad01d9da23b4b614f4e4a6a"
+      },
+      "new": {
+        "url": "https://storage.googleapis.com/chrome-for-testing-public/120.0.6099.109/linux64/chrome-linux64.zip",
+        "member": "chrome-linux64/chrome",
+        "sha256": "bcb22c5242aabf184c6fadd86ee58b3ae35739177edac9de3938ed33791d4ddf"
+      }
+    },
+    {
+      "name": "chrome-dll-120",
+      "kind": "pe",
+      "note": "chrome.dll, as Courgette and Zucchini target (Chrome for Testing builds)",
+      "old": {
+        "url": "https://storage.googleapis.com/chrome-for-testing-public/120.0.6099.71/win64/chrome-win64.zip",
+        "member": "chrome-win64/chrome.dll",
+        "sha256": "ced0b611509e37eea5b9bbda4ad6469ccaa81db9f056aa5f29b488d6a1662883"
+      },
+      "new": {
+        "url": "https://storage.googleapis.com/chrome-for-testing-public/120.0.6099.109/win64/chrome-win64.zip",
+        "member": "chrome-win64/chrome.dll",
+        "sha256": "8ed684af3a6362f47042cd4f3cf2688ddbf06c2bb3f4658f1cee2dbcb8ba5799"
+      }
+    },
+    {
+      "name": "courgette-setup",
+      "kind": "pe",
+      "note": "Courgette's own x86 test executables",
+      "old": {
+        "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/120.0.6099.1/courgette/testdata/setup1.exe?format=TEXT",
+        "base64": true,
+        "sha256": "5ed402cbf9b52bd174a928f169f33b7c0623a228155f956aaf2bf0b4ea2286ff"
+      },
+      "new": {
+        "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/120.0.6099.1/courgette/testdata/setup2.exe?format=TEXT",
+        "base64": true,
+        "sha256": "33979a9733c986ff32c8b3791cbce6b04261119dc9a8a4c27aa6e0c778a0cc0c"
+      }
+    },
+    {
+      "name": "courgette-chrome64",
+      "kind": "pe",
+      "note": "Courgette's own x64 test executables",
+      "old": {
+        "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/120.0.6099.1/courgette/testdata/chrome64_1.exe?format=TEXT",
+        "base64": true,
+        "sha256": "e67ebd0a1b122543c17f5cae31756ed630f805efc917cfacb81c9ff3db178ae6"
+      },
+      "new": {
+        "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/120.0.6099.1/courgette/testdata/chrome64_2.exe?format=TEXT",
+        "base64": true,
+        "sha256": "32cf6ea83d2d8b45edb40dbe90e1932c1d83ff6e804ef481662326e5ec3dfd11"
+      }
+    },
+    {
+      "name": "libxul-69.0-69.0.1",
+      "kind": "elf",
+      "note": "Firefox 69's libxul, the library Mozilla compared Zucchini, Courgette and bsdiff on (here its Linux build)",
+      "old": {
+        "url": "https://archive.mozilla.org/pub/firefox/releases/69.0/linux-x86_64/en-US/firefox-69.0.tar.bz2",
+        "member": "firefox/libxul.so",
+        "sha256": "549649dfa629a9a88771b0f7ccea3086a7cfbe52fe2c8614a6dc959abc662e4c"
+      },
+      "new": {
+        "url": "https://archive.mozilla.org/pub/firefox/releases/69.0.1/linux-x86_64/en-US/firefox-69.0.1.tar.bz2",
+        "member": "firefox/libxul.so",
+        "sha256": "8aded2390946d3c12f8f9a99ab5764a9dcf041907651c3dff0188fbfb8890a99"
+      }
+    },
+    {
+      "name": "curl-7.85.0-7.86.0",
+      "kind": "tar",
+      "note": "curl source tarballs, from HDiffPatch's test set",
+      "old": {
+        "url": "https://curl.se/download/curl-7.85.0.tar.xz",
+        "decompress": true,
+        "sha256": "88b54a6d4b9a48cb4d873c7056dcba997ddd5b7be5a2d537a4acb55c20b04be6"
+      },
+      "new": {
+        "url": "https://curl.se/download/curl-7.86.0.tar.xz",
+        "decompress": true,
+        "sha256": "2d61116e5f485581f6d59865377df4463f2e788677ac43222b496d4e49fb627b"
+      }
+    },
+    {
+      "name": "postgresql-14.6-15.1",
+      "kind": "tar",
+      "note": "PostgreSQL source tarballs, from HDiffPatch's test set",
+      "old": {
+        "url": "https://ftp.postgresql.org/pub/source/v14.6/postgresql-14.6.tar.bz2",
+        "decompress": true,
+        "sha256": "508840fc1809d39ab72274d5f137dabb9fd7fb4f933da4168aeebb20069edf22"
+      },
+      "new": {
+        "url": "https://ftp.postgresql.org/pub/source/v15.1/postgresql-15.1.tar.bz2",
+        "decompress": true,
+        "sha256": "64fdf23d734afad0dfe4077daca96ac51dcd697e68ae2d3d4ca6c45cb14e21ae"
+      }
+    },
+    {
+      "name": "ffmpeg-4.4.3-5.1.2",
+      "kind": "tar",
+      "note": "FFmpeg source tarballs, from HDiffPatch's test set",
+      "old": {
+        "url": "https://ffmpeg.org/releases/ffmpeg-4.4.3.tar.xz",
+        "decompress": true,
+        "sha256": "6c5b6c195e61534766a0b5fe16acc919170c883362612816d0a1c7f4f947006e"
+      },
+      "new": {
+        "url": "https://ffmpeg.org/releases/ffmpeg-5.1.2.tar.xz",
+        "decompress": true,
+        "sha256": "619e706d662c8420859832ddc259cd4d4096a48a2ce1eefd052db9e440eef3dc"
+      }
+    },
+    {
+      "name": "go-1.19.2-1.19.3",
+      "kind": "tar",
+      "note": "Go linux-amd64 distributions, from HDiffPatch's test set",
+      "old": {
+        "url": "https://go.dev/dl/go1.19.2.linux-amd64.tar.gz",
+        "decompress": true,
+        "sha256": "5e8c5a74fe6470dd7e055a461acda8bb4050ead8c2df70f227e3ff7d8eb7eeb6"
+      },
+      "new": {
+        "url": "https://go.dev/dl/go1.19.3.linux-amd64.tar.gz",
+        "decompress": true,
+        "sha256": "74b9640724fd4e6bb0ed2a1bc44ae813a03f1e72a4c76253e2d5c015494430ba"
+      }
+    },
+    {
+      "name": "vscode-1.69.2-1.73.1",
+      "kind": "tar",
+      "note": "VS Code for Windows x64 as a tar of its files, from HDiffPatch's test set",
+      "old": {
+        "url": "https://update.code.visualstudio.com/1.69.2/win32-x64-archive/stable",
+        "repack": "tar",
+        "sha256": "3abae00306f74df39b7b213844440b7ed8ecea64844b844bdfb6a94cee88bc10"
+      },
+      "new": {
+        "url": "https://update.code.visualstudio.com/1.73.1/win32-x64-archive/stable",
+        "repack": "tar",
+        "sha256": "a97777ae1661922c839c6ee4bf59b5032f8fa1208e89a4b55226439841dc5238"
+      }
+    },
+    {
+      "name": "python-3.7.3-3.8.1",
+      "kind": "tar",
+      "note": "Python source tarballs, as detools uses",
+      "old": {
+        "url": "https://www.python.org/ftp/python/3.7.3/Python-3.7.3.tgz",
+        "decompress": true,
+        "sha256": "d62e3015f2f89c970ac52343976b406694931742fbde2fed8d1ce8ebb4e1f8ff"
+      },
+      "new": {
+        "url": "https://www.python.org/ftp/python/3.8.1/Python-3.8.1.tgz",
+        "decompress": true,
+        "sha256": "c7cfa39a43b994621b245e029769e9126caa2a93571cee2e743b213cceac35fb"
+      }
+    },
+    {
+      "name": "micropython-esp8266",
+      "kind": "firmware",
+      "note": "MicroPython ESP8266 firmware images, as detools uses",
+      "old": {
+        "url": "https://micropython.org/resources/firmware/ESP8266_GENERIC-20240222-v1.22.2.bin",
+        "sha256": "e8ba6a7f7e254531423d3c1a00315c6fb020e8b078de36299922f48b2457bee9"
+      },
+      "new": {
+        "url": "https://micropython.org/resources/firmware/ESP8266_GENERIC-20240602-v1.23.0.bin",
+        "sha256": "eaeec5305ba43146290296b126df3b15159b33c4ec2483bba6a3351e81dc9974"
+      }
+    },
+    {
+      "name": "fenix-132-133",
+      "kind": "apk",
+      "note": "Firefox for Android APKs, an app update of the kind archive-patcher targets",
+      "old": {
+        "url": "https://archive.mozilla.org/pub/fenix/releases/132.0/android/fenix-132.0-android-arm64-v8a/fenix-132.0.multi.android-arm64-v8a.apk",
+        "sha256": "1b303fda4d50beac8d44732e67b29757a4d6e0006cda848e5a9d239948ad7a36"
+      },
+      "new": {
+        "url": "https://archive.mozilla.org/pub/fenix/releases/133.0/android/fenix-133.0-android-arm64-v8a/fenix-133.0.multi.android-arm64-v8a.apk",
+        "sha256": "d421d78138009f384bb9000ab283fbc137c3cfc3cf4043ce55d2135aae971c77"
+      }
+    },
+    {
+      "name": "debian-netinst-12.7-12.8",
+      "kind": "iso",
+      "note": "Debian netinst ISO images, a Linux ISO point release",
+      "old": {
+        "url": "https://cdimage.debian.org/cdimage/archive/12.7.0/amd64/iso-cd/debian-12.7.0-amd64-netinst.iso",
+        "sha256": "8fde79cfc6b20a696200fc5c15219cf6d721e8feb367e9e0e33a79d1cb68fa83"
+      },
+      "new": {
+        "url": "https://cdimage.debian.org/cdimage/archive/12.8.0/amd64/iso-cd/debian-12.8.0-amd64-netinst.iso",
+        "sha256": "04396d12b0f377958a070c38a923c227832fa3b3e18ddc013936ecf492e9fbb3"
+      }
+    },
+    {
+      "name": "debian-cloud-qcow2",
+      "kind": "vm",
+      "note": "Debian cloud VM disk images two weeks apart",
+      "old": {
+        "url": "https://cloud.debian.org/images/cloud/bookworm/20241110-1927/debian-12-generic-amd64-20241110-1927.qcow2",
+        "sha256": "f82fbde02af2bb9a83a559f9ff96ff98d7e482d78dbc221aba38f3f1bea12e73"
+      },
+      "new": {
+        "url": "https://cloud.debian.org/images/cloud/bookworm/20241125-1942/debian-12-generic-amd64-20241125-1942.qcow2",
+        "sha256": "c53f2255bec6bfe8136ed2491a27306c85c6f8735eab149e14f7c8e21303798d"
+      }
+    },
+    {
+      "name": "obs-pdb-32.0.0-32.0.1",
+      "kind": "pdb",
+      "note": "OBS Studio's Windows PDB debug symbols as a tar",
+      "old": {
+        "url": "https://github.com/obsproject/obs-studio/releases/download/32.0.0/OBS-Studio-32.0.0-Windows-x64-PDBs.zip",
+        "repack": "tar",
+        "sha256": "ecaf6f341d6fcf6871ab07bcc9148f9ddeb29682ec42ac74dbe4ef93adb4f947"
+      },
+      "new": {
+        "url": "https://github.com/obsproject/obs-studio/releases/download/32.0.1/OBS-Studio-32.0.1-Windows-x64-PDBs.zip",
+        "repack": "tar",
+        "sha256": "a1148077106bf51de6fdcc758ea0be40f0b87797fa1c0f26a4eb88243e52d434"
+      }
+    }
+  ]
+}

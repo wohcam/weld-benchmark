@@ -1,0 +1,79 @@
+{
+  "pairs": [
+    {
+      "name": "node-linux-arm64",
+      "kind": "elf-arm64",
+      "note": "Node.js linux-arm64 ELF, GCC C++ over 100 MB",
+      "old": {
+        "url": "https://nodejs.org/dist/v22.11.0/node-v22.11.0-linux-arm64.tar.xz",
+        "sha256": "6031d04b98f59ff0f7cb98566f65b115ecd893d3b7870821171708cdbaf7ae6e",
+        "member": "node-v22.11.0-linux-arm64/bin/node"
+      },
+      "new": {
+        "url": "https://nodejs.org/dist/v22.12.0/node-v22.12.0-linux-arm64.tar.xz",
+        "sha256": "8cfd5a8b9afae5a2e0bd86b0148ca31d2589c0ea669c2d0b11c132e35d90ed68",
+        "member": "node-v22.12.0-linux-arm64/bin/node"
+      }
+    },
+    {
+      "name": "gh-linux-arm64",
+      "kind": "elf-arm64",
+      "note": "GitHub CLI linux-arm64 ELF, Go",
+      "old": {
+        "url": "https://github.com/cli/cli/releases/download/v2.63.1/gh_2.63.1_linux_arm64.tar.gz",
+        "sha256": "5574d86a5f75276db435a5de80b402f4c9c8111f3d48359070a6fbde1d7edba5",
+        "member": "gh_2.63.1_linux_arm64/bin/gh"
+      },
+      "new": {
+        "url": "https://github.com/cli/cli/releases/download/v2.63.2/gh_2.63.2_linux_arm64.tar.gz",
+        "sha256": "0f31e2a8549c64b5c1679f0b99ce5e0dac7c91da9e86f6246adb8805b0f0b4bb",
+        "member": "gh_2.63.2_linux_arm64/bin/gh"
+      }
+    },
+    {
+      "name": "rg-linux-arm64",
+      "kind": "elf-arm64",
+      "note": "ripgrep linux-aarch64 ELF, Rust",
+      "old": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/14.1.0/ripgrep-14.1.0-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "c8c210b99844fbf16b7a36d1c963e8351bca5ff2dd7c788f5fba4ac18ba8c60d",
+        "member": "ripgrep-14.1.0-aarch64-unknown-linux-gnu/rg"
+      },
+      "new": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/14.1.1/ripgrep-14.1.1-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "c827481c4ff4ea10c9dc7a4022c8de5db34a5737cb74484d62eb94a95841ab2f",
+        "member": "ripgrep-14.1.1-aarch64-unknown-linux-gnu/rg"
+      }
+    },
+    {
+      "name": "node-darwin-arm64",
+      "kind": "macho-arm64",
+      "note": "Node.js macOS Apple Silicon Mach-O arm64",
+      "old": {
+        "url": "https://nodejs.org/dist/v22.11.0/node-v22.11.0-darwin-arm64.tar.xz",
+        "sha256": "c379a90c6aa605b74042a233ddcda4247b347ba5732007d280e44422cc8f9ecb",
+        "member": "node-v22.11.0-darwin-arm64/bin/node"
+      },
+      "new": {
+        "url": "https://nodejs.org/dist/v22.12.0/node-v22.12.0-darwin-arm64.tar.xz",
+        "sha256": "0047be0cfda922eb73876f9ef41de361c36b7654c884d13d9b783b0efd1db9aa",
+        "member": "node-v22.12.0-darwin-arm64/bin/node"
+      }
+    },
+    {
+      "name": "cmake-win-arm64",
+      "kind": "pe-arm64",
+      "note": "CMake Windows ARM64 PE",
+      "old": {
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.4/cmake-3.30.4-windows-arm64.zip",
+        "sha256": "cf293501e0ec1bd12e9ed7365c03937ac80742e5d29b836dc3b125bb76d25e98",
+        "member": "cmake-3.30.4-windows-arm64/bin/cmake.exe"
+      },
+      "new": {
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.5/cmake-3.30.5-windows-arm64.zip",
+        "sha256": "b5fa431bd569b591717a9a0f77c0ab56b072ef8603f924401227c178ac7072d9",
+        "member": "cmake-3.30.5-windows-arm64/bin/cmake.exe"
+      }
+    }
+  ]
+}
