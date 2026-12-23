@@ -1,0 +1,20 @@
+{
+  "name": "weld-benchmark",
+  "description": "Benchmarks of weld against other binary diff tools",
+  "license": "MIT",
+  "builtin-baseline": "175007f70fdc66f6e7de4174a135b4082ba10703",
+  "dependencies": [
+    "blake3",
+    "hdiffpatch",
+    "liblzma",
+    "libsais",
+    "lz4",
+    "xxhash",
+    {
+      "name": "zstd",
+      "features": [
+        "tools"
+      ]
+    }
+  ]
+}

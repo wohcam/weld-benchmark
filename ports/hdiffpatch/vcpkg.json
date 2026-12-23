@@ -1,0 +1,19 @@
+{
+  "name": "hdiffpatch",
+  "version-date": "2026-07-31",
+  "port-version": 3,
+  "description": "hdiffz, hpatchz and their libraries with zstd as the only compressor, for benchmarks",
+  "homepage": "https://github.com/sisong/HDiffPatch",
+  "license": "MIT",
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    },
+    "zstd"
+  ]
+}

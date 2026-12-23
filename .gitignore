@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/.clang-format
+!/.clang-tidy
+!/.editorconfig
+!/.gitattributes
+!/CMakeLists.txt
+!/CMakePresets.json
+!/LICENSE
+!/bidiff/
+!/harness/
+!/ports/
+!/src/
+!/vcpkg-configuration.json
+!/vcpkg.json
+__pycache__/
