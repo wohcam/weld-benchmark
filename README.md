@@ -19,6 +19,11 @@ of weld.
   pinned competitor sources (`competitors.json`).
 - `bidiff/`: a Rust driver that times bidiff in process.
 
+## Results
+
+`results/` holds the runs that weld's documentation quotes, each with its report, every sample, the commits and the
+machine: `results/weld-1.0.0` is the comparison in weld 1.0.0's README.
+
 ## Building
 
 CMake 4.5, Ninja, vcpkg (`VCPKG_ROOT`) and a C++23 compiler: MSVC or clang-cl on Windows, GCC or Clang on Linux.

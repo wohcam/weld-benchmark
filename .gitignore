@@ -12,6 +12,7 @@
 !/data/
 !/harness/
 !/ports/
+!/results/
 !/src/
 !/vcpkg-configuration.json
 !/vcpkg.json

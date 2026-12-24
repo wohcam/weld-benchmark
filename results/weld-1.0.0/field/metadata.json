@@ -1,0 +1,639 @@
+{
+  "schema": 3,
+  "started_utc": "2026-12-24T01:11:40.113481+00:00",
+  "benchmark_revision": "963f5ecd64d959fb07b2b989c6acae1bc5bb2f04",
+  "benchmark_working_tree": "",
+  "weld_source": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\_deps\\weld-src",
+  "weld_revision": "52b100dcc04dd96f5f655a752af19a9a52543f16",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "machine": "AMD64",
+  "cpu": "AMD64 Family 26 Model 36 Stepping 0, AuthenticAMD",
+  "logical_cpus": 20,
+  "affinity": null,
+  "arguments": {
+    "build": "build\\msvc-release",
+    "pairs": "data\\pairs-field.json",
+    "data": "C:\\weld-bench\\inputs\\field",
+    "protocol": "screen",
+    "runs": null,
+    "diff_runs": 3,
+    "apply_runs": 3,
+    "yardstick_runs": 1,
+    "threads": [
+      20
+    ],
+    "hpatch_threads": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "hdiff_format": "SD",
+    "hdiff_window": null,
+    "windows": 1,
+    "window_gap": 60,
+    "cache": "warm",
+    "lock_file": null,
+    "quiet_seconds": 90,
+    "output": "C:\\weld-bench\\runs-1.0.0\\field",
+    "weld": null,
+    "tool": [],
+    "tool_manifest": "build\\bench-deps\\builds.json",
+    "baseline_weld": null,
+    "baseline_revision": null,
+    "competitors": [
+      "weld",
+      "weld-fast",
+      "weld-max",
+      "weld-mem",
+      "hdiffz",
+      "hdiffz-fast",
+      "hdiffz-max",
+      "bidiff",
+      "bidiff-max",
+      "zstd",
+      "zstd-fast",
+      "zstd-max",
+      "xdelta3",
+      "xdelta3-fast",
+      "xdelta3-max",
+      "bsdiff"
+    ],
+    "weld_memory": 0,
+    "only": null,
+    "downloads": "C:\\weld-bench\\downloads",
+    "tolerate_failures": true,
+    "timeout": 10800.0,
+    "process_only": true
+  },
+  "tools": {
+    "bidiff": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff\\target\\release\\bidiff.exe",
+      "sha256": "764c223f38ea088ea6f972cb0a0e92fd9d03db26b24528c97b9581bfabfda9c5",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff\\target\\release\\bidiff.exe",
+          "-v"
+        ],
+        "exit": 2,
+        "output": "error: unexpected argument '-v' found\n\nUsage: bidiff.exe <COMMAND>\n\nFor more information, try '--help'."
+      }
+    },
+    "hdiffz": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\hdiffpatch\\hdiffz.exe",
+      "sha256": "80726eecb0123fcca77dcb61f71d140b9cc31c59c640b330fc1a16c6c30a4da4",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\hdiffpatch\\hdiffz.exe",
+          "-v"
+        ],
+        "exit": 0,
+        "output": "HDiffPatch::hdiffz v5.1.3"
+      }
+    },
+    "hdiffz-lzma2": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build\\hdiffz-lzma2.exe",
+      "sha256": "507e425a2ae2a52c611b4da2fc4fdf5a9c761d7719d40f8e5674c79cabd80f77",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build\\hdiffz-lzma2.exe",
+          "-v"
+        ],
+        "exit": 0,
+        "output": "HDiffPatch::hdiffz v5.1.3"
+      }
+    },
+    "hpatchz": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\hdiffpatch\\hpatchz.exe",
+      "sha256": "fa3dbcd59117fbe695bbbaa89e04da49b81125a787fab3871a649a1f6b82a8f4",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\hdiffpatch\\hpatchz.exe",
+          "-v"
+        ],
+        "exit": 0,
+        "output": "HDiffPatch::hpatchz v5.1.3"
+      }
+    },
+    "hpatchz-lzma2": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build\\hpatchz-lzma2.exe",
+      "sha256": "9d043240f022855d67a521eb5b3d06ec72d4ef9dc49771c467eff7666ff5f237",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build\\hpatchz-lzma2.exe",
+          "-v"
+        ],
+        "exit": 0,
+        "output": "HDiffPatch::hpatchz v5.1.3"
+      }
+    },
+    "weld": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\bin\\weld.exe",
+      "sha256": "07b77d6ef90dd77dc2e208920b357589b067c762fceb6b72090905507568aac9",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\bin\\weld.exe",
+          "--version"
+        ],
+        "exit": 0,
+        "output": "weld 1.0.0"
+      }
+    },
+    "xdelta3": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\xdelta3.exe",
+      "sha256": "0f45bbba8657377ef4587bbd97c245e8136951283a5db965ac3108f7099a3f4a",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\xdelta3.exe",
+          "--version"
+        ],
+        "exit": 1,
+        "output": "Xdelta version 3.3.0, Copyright (C) Joshua MacDonald\nXdelta comes with ABSOLUTELY NO WARRANTY.\nLicensed under the Apache License, Version 2.0\nSee \"LICENSE\" for details.\nRun xdelta3 from a command shell.\nusage: xdelta3 [command/options] [input [output]]\nmake patch:\n\n  xdelta3.exe -e -s old_file new_file delta_file\n\napply patch:\n\n  xdelta3.exe -d -s old_file delta_file decoded_new_file\n\nspecial command names:\n    config      prints xdelta3 configuration\n    decode      decompress the input\n    encode      compress the input\n    test        run the builtin tests\nspecial commands for VCDIFF inputs:\n    printdelta  print information about the entire delta\n    printhdr    print information about the first window\n    printhdrs   print information about all windows\n    recode      encode with new application/secondary settings\n    merge       merge VCDIFF inputs (see below)\nmerge patches:\n\n  xdelta3 merge -m 1.vcdiff -m 2.vcdiff 3.vcdiff merged.vcdiff\n\nstandard options:\n   -0 .. -9     compression level\n   -c           use stdout\n   -d           decompress\n   -e           compress\n   -f           force (overwrite, ignore trailing garbage)\n   -h           show help\n   -q           be quiet\n   -v           be verbose (repeat for more detail)\n   -V           show version\nmemory options:\n   -B bytes     source window size\n   -W bytes     input window size\n   -P size      compression duplicates window\n   -I size      instruction buffer size (0 = unlimited)\ncompression options:\n   -s source    source file to copy from (if any)\n   -S [lzma|djw|fgk|none] select secondary compression\n                (default: lzma when built in; none disables it)\n   -N           disable small string-matching compression\n   -D           disable external decompression (encode/decode)\n   -R           disable external recompression (decode)\n   -G           omit detected compression level from app-header\n                (encode; emits a legacy header older versions read)\n   -n           disable checksum (encode/decode)\n   -a           disable armor (whole-file BLAKE3 verification,\n                on by default; requires a seekable source)\n   -C           soft config (encode, undocumented)\n   -A [apphead] disable/provide application header (encode)\n   -J           disable output (check/compute only)\n   -m           arguments for \"merge\"\nthe XDELTA environment variable may contain extra args:\n   XDELTA=\"-s source-x.y.tar.gz\" \\\n   tar --use-compress-program=xdelta3 \\\n       -cf target-x.z.tar.gz.vcdiff target-x.y"
+      }
+    },
+    "zstd": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\zstd\\zstd.exe",
+      "sha256": "e29e6539eb128c0d8e2d4d552086fd00d875829e8654487227ed1843079d31e1",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\zstd\\zstd.exe",
+          "--version"
+        ],
+        "exit": 0,
+        "output": "*** Zstandard CLI (64-bit) v1.6.0, by Yann Collet ***"
+      }
+    },
+    "weld-fast": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\bin\\weld.exe",
+      "sha256": "07b77d6ef90dd77dc2e208920b357589b067c762fceb6b72090905507568aac9",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\bin\\weld.exe",
+          "--version"
+        ],
+        "exit": 0,
+        "output": "weld 1.0.0"
+      }
+    },
+    "weld-max": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\bin\\weld.exe",
+      "sha256": "07b77d6ef90dd77dc2e208920b357589b067c762fceb6b72090905507568aac9",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\bin\\weld.exe",
+          "--version"
+        ],
+        "exit": 0,
+        "output": "weld 1.0.0"
+      }
+    },
+    "weld-mem": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\bin\\weld.exe",
+      "sha256": "07b77d6ef90dd77dc2e208920b357589b067c762fceb6b72090905507568aac9",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\bin\\weld.exe",
+          "--version"
+        ],
+        "exit": 0,
+        "output": "weld 1.0.0"
+      }
+    },
+    "hdiffz-fast": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\hdiffpatch\\hdiffz.exe",
+      "sha256": "80726eecb0123fcca77dcb61f71d140b9cc31c59c640b330fc1a16c6c30a4da4",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\hdiffpatch\\hdiffz.exe",
+          "-v"
+        ],
+        "exit": 0,
+        "output": "HDiffPatch::hdiffz v5.1.3"
+      }
+    },
+    "hdiffz-max": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build\\hdiffz-lzma2.exe",
+      "sha256": "507e425a2ae2a52c611b4da2fc4fdf5a9c761d7719d40f8e5674c79cabd80f77",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build\\hdiffz-lzma2.exe",
+          "-v"
+        ],
+        "exit": 0,
+        "output": "HDiffPatch::hdiffz v5.1.3"
+      }
+    },
+    "bidiff-max": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff\\target\\release\\bidiff.exe",
+      "sha256": "764c223f38ea088ea6f972cb0a0e92fd9d03db26b24528c97b9581bfabfda9c5",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff\\target\\release\\bidiff.exe",
+          "-v"
+        ],
+        "exit": 2,
+        "output": "error: unexpected argument '-v' found\n\nUsage: bidiff.exe <COMMAND>\n\nFor more information, try '--help'."
+      }
+    },
+    "zstd-fast": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\zstd\\zstd.exe",
+      "sha256": "e29e6539eb128c0d8e2d4d552086fd00d875829e8654487227ed1843079d31e1",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\zstd\\zstd.exe",
+          "--version"
+        ],
+        "exit": 0,
+        "output": "*** Zstandard CLI (64-bit) v1.6.0, by Yann Collet ***"
+      }
+    },
+    "zstd-max": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\zstd\\zstd.exe",
+      "sha256": "e29e6539eb128c0d8e2d4d552086fd00d875829e8654487227ed1843079d31e1",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\msvc-release\\vcpkg_installed\\x64-windows-static\\tools\\zstd\\zstd.exe",
+          "--version"
+        ],
+        "exit": 0,
+        "output": "*** Zstandard CLI (64-bit) v1.6.0, by Yann Collet ***"
+      }
+    },
+    "xdelta3-fast": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\xdelta3.exe",
+      "sha256": "0f45bbba8657377ef4587bbd97c245e8136951283a5db965ac3108f7099a3f4a",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\xdelta3.exe",
+          "--version"
+        ],
+        "exit": 1,
+        "output": "Xdelta version 3.3.0, Copyright (C) Joshua MacDonald\nXdelta comes with ABSOLUTELY NO WARRANTY.\nLicensed under the Apache License, Version 2.0\nSee \"LICENSE\" for details.\nRun xdelta3 from a command shell.\nusage: xdelta3 [command/options] [input [output]]\nmake patch:\n\n  xdelta3.exe -e -s old_file new_file delta_file\n\napply patch:\n\n  xdelta3.exe -d -s old_file delta_file decoded_new_file\n\nspecial command names:\n    config      prints xdelta3 configuration\n    decode      decompress the input\n    encode      compress the input\n    test        run the builtin tests\nspecial commands for VCDIFF inputs:\n    printdelta  print information about the entire delta\n    printhdr    print information about the first window\n    printhdrs   print information about all windows\n    recode      encode with new application/secondary settings\n    merge       merge VCDIFF inputs (see below)\nmerge patches:\n\n  xdelta3 merge -m 1.vcdiff -m 2.vcdiff 3.vcdiff merged.vcdiff\n\nstandard options:\n   -0 .. -9     compression level\n   -c           use stdout\n   -d           decompress\n   -e           compress\n   -f           force (overwrite, ignore trailing garbage)\n   -h           show help\n   -q           be quiet\n   -v           be verbose (repeat for more detail)\n   -V           show version\nmemory options:\n   -B bytes     source window size\n   -W bytes     input window size\n   -P size      compression duplicates window\n   -I size      instruction buffer size (0 = unlimited)\ncompression options:\n   -s source    source file to copy from (if any)\n   -S [lzma|djw|fgk|none] select secondary compression\n                (default: lzma when built in; none disables it)\n   -N           disable small string-matching compression\n   -D           disable external decompression (encode/decode)\n   -R           disable external recompression (decode)\n   -G           omit detected compression level from app-header\n                (encode; emits a legacy header older versions read)\n   -n           disable checksum (encode/decode)\n   -a           disable armor (whole-file BLAKE3 verification,\n                on by default; requires a seekable source)\n   -C           soft config (encode, undocumented)\n   -A [apphead] disable/provide application header (encode)\n   -J           disable output (check/compute only)\n   -m           arguments for \"merge\"\nthe XDELTA environment variable may contain extra args:\n   XDELTA=\"-s source-x.y.tar.gz\" \\\n   tar --use-compress-program=xdelta3 \\\n       -cf target-x.z.tar.gz.vcdiff target-x.y"
+      }
+    },
+    "xdelta3-max": {
+      "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\xdelta3.exe",
+      "sha256": "0f45bbba8657377ef4587bbd97c245e8136951283a5db965ac3108f7099a3f4a",
+      "version": {
+        "command": [
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\xdelta3.exe",
+          "--version"
+        ],
+        "exit": 1,
+        "output": "Xdelta version 3.3.0, Copyright (C) Joshua MacDonald\nXdelta comes with ABSOLUTELY NO WARRANTY.\nLicensed under the Apache License, Version 2.0\nSee \"LICENSE\" for details.\nRun xdelta3 from a command shell.\nusage: xdelta3 [command/options] [input [output]]\nmake patch:\n\n  xdelta3.exe -e -s old_file new_file delta_file\n\napply patch:\n\n  xdelta3.exe -d -s old_file delta_file decoded_new_file\n\nspecial command names:\n    config      prints xdelta3 configuration\n    decode      decompress the input\n    encode      compress the input\n    test        run the builtin tests\nspecial commands for VCDIFF inputs:\n    printdelta  print information about the entire delta\n    printhdr    print information about the first window\n    printhdrs   print information about all windows\n    recode      encode with new application/secondary settings\n    merge       merge VCDIFF inputs (see below)\nmerge patches:\n\n  xdelta3 merge -m 1.vcdiff -m 2.vcdiff 3.vcdiff merged.vcdiff\n\nstandard options:\n   -0 .. -9     compression level\n   -c           use stdout\n   -d           decompress\n   -e           compress\n   -f           force (overwrite, ignore trailing garbage)\n   -h           show help\n   -q           be quiet\n   -v           be verbose (repeat for more detail)\n   -V           show version\nmemory options:\n   -B bytes     source window size\n   -W bytes     input window size\n   -P size      compression duplicates window\n   -I size      instruction buffer size (0 = unlimited)\ncompression options:\n   -s source    source file to copy from (if any)\n   -S [lzma|djw|fgk|none] select secondary compression\n                (default: lzma when built in; none disables it)\n   -N           disable small string-matching compression\n   -D           disable external decompression (encode/decode)\n   -R           disable external recompression (decode)\n   -G           omit detected compression level from app-header\n                (encode; emits a legacy header older versions read)\n   -n           disable checksum (encode/decode)\n   -a           disable armor (whole-file BLAKE3 verification,\n                on by default; requires a seekable source)\n   -C           soft config (encode, undocumented)\n   -A [apphead] disable/provide application header (encode)\n   -J           disable output (check/compute only)\n   -m           arguments for \"merge\"\nthe XDELTA environment variable may contain extra args:\n   XDELTA=\"-s source-x.y.tar.gz\" \\\n   tar --use-compress-program=xdelta3 \\\n       -cf target-x.z.tar.gz.vcdiff target-x.y"
+      }
+    }
+  },
+  "cmake_cache": {
+    "CMAKE_BUILD_TYPE:STRING": "Release",
+    "CMAKE_CXX_COMPILER:STRING": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe",
+    "CMAKE_CXX_FLAGS:STRING": "/DWIN32 /D_WINDOWS /EHsc",
+    "CMAKE_CXX_FLAGS_DEBUG:STRING": "/Ob0 /Od",
+    "CMAKE_CXX_FLAGS_MINSIZEREL:STRING": "/O1 /Ob1 /DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELEASE:STRING": "/O2 /Ob2 /DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELWITHDEBINFO:STRING": "/O2 /Ob1 /DNDEBUG",
+    "FETCHCONTENT_BASE_DIR:PATH": "C:/dev/cpp/weld-benchmark/build/msvc-release/_deps",
+    "FETCHCONTENT_SOURCE_DIR_WELD:PATH": "",
+    "WELD_BENCHMARK_CLANG_TIDY:BOOL": "OFF",
+    "WELD_BENCHMARK_INTERNAL:BOOL": "ON",
+    "WELD_BUILD_MODULE:BOOL": "ON",
+    "WELD_BUILD_SHARED:BOOL": "OFF",
+    "WELD_CLANG_TIDY:BOOL": "OFF",
+    "WELD_COVERAGE:BOOL": "OFF",
+    "WELD_FUZZ:BOOL": "OFF",
+    "WELD_GIT_REPOSITORY:STRING": "C:/dev/cpp/weld",
+    "WELD_GIT_TAG:STRING": "52b100dcc04dd96f5f655a752af19a9a52543f16",
+    "WELD_HARDENED_STDLIB:BOOL": "OFF",
+    "WELD_IMPORT_STD:BOOL": "ON",
+    "WELD_IPO:BOOL": "OFF",
+    "WELD_SANITIZERS:STRING": "",
+    "WELD_TEST_BINDINGS:BOOL": "OFF",
+    "WELD_WARNINGS_AS_ERRORS:BOOL": "OFF",
+    "CMAKE_CXX_FLAGS-ADVANCED:INTERNAL": "1",
+    "CMAKE_CXX_FLAGS_DEBUG-ADVANCED:INTERNAL": "1",
+    "CMAKE_CXX_FLAGS_MINSIZEREL-ADVANCED:INTERNAL": "1",
+    "CMAKE_CXX_FLAGS_RELEASE-ADVANCED:INTERNAL": "1",
+    "CMAKE_CXX_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL": "1"
+  },
+  "compiler": {
+    "command": [
+      "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe"
+    ],
+    "exit": 0,
+    "output": "usage: cl [ option... ] filename... [ /link linkoption... ]\nMicrosoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64\nCopyright (C) Microsoft Corporation.  All rights reserved."
+  },
+  "ci_caution": "Per-window CIs describe timing dispersion, not cross-window or cross-machine uncertainty",
+  "pairs_file": {
+    "path": "data\\pairs-field.json",
+    "sha256": "d7324f881af88e759b76a0d862d002bb2fda12fece8448903c83ac807a113126"
+  },
+  "filesystems": {},
+  "bsdiff4_version": "1.4.4",
+  "competitor_builds": {
+    "tools": {
+      "bidiff_bench": {
+        "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff-driver\\release\\weld-bidiff-bench.exe",
+        "sha256": "b654b91a4b65036a1dae17d6089d9bc7309e7578222515c3cf1f9071e9622270",
+        "revision": "1447c610101c53b48e56d5414fdf69d90bc74e91",
+        "cargo_lock_sha256": "f424dd85c75fc1c35b1112bce56d2c2a3e7de2b5246ad0928bc633a340af9a0b"
+      },
+      "bidiff": {
+        "repository": "https://github.com/divvun/bidiff.git",
+        "revision": "1447c610101c53b48e56d5414fdf69d90bc74e91",
+        "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff\\target\\release\\bidiff.exe",
+        "sha256": "764c223f38ea088ea6f972cb0a0e92fd9d03db26b24528c97b9581bfabfda9c5",
+        "cargo_lock_sha256": "947c1120c165d855d91b89bed20cff462f3bb3fbe0d5898fdd02fcd5866d73c0"
+      },
+      "xdelta3": {
+        "repository": "https://github.com/jmacd/xdelta.git",
+        "revision": "ea1ecfb50afc333a5f446ee7cf1cf697fd03ff2a",
+        "blake3_revision": "93a431c78a52d7ccf0f366f106467f5070e6075e",
+        "xz_revision": "9d0743bb9629e8a55ea7b1b40b981514a1f68408",
+        "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\xdelta3.exe",
+        "sha256": "0f45bbba8657377ef4587bbd97c245e8136951283a5db965ac3108f7099a3f4a"
+      },
+      "hdiffz-lzma2": {
+        "hdiffpatch": {
+          "repository": "https://github.com/sisong/HDiffPatch.git",
+          "revision": "3b9dca715ca492873bf2c49e22e5d5b7d2a78620",
+          "build": "vcpkg overlay port ports/hdiffpatch"
+        },
+        "lzma": {
+          "repository": "https://github.com/sisong/lzma.git",
+          "revision": "44809544b95bbf2dccec75d954657ff76fc349ff"
+        },
+        "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build\\hdiffz-lzma2.exe",
+        "sha256": "507e425a2ae2a52c611b4da2fc4fdf5a9c761d7719d40f8e5674c79cabd80f77"
+      },
+      "hpatchz-lzma2": {
+        "hdiffpatch": {
+          "repository": "https://github.com/sisong/HDiffPatch.git",
+          "revision": "3b9dca715ca492873bf2c49e22e5d5b7d2a78620",
+          "build": "vcpkg overlay port ports/hdiffpatch"
+        },
+        "lzma": {
+          "repository": "https://github.com/sisong/lzma.git",
+          "revision": "44809544b95bbf2dccec75d954657ff76fc349ff"
+        },
+        "path": "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build\\hpatchz-lzma2.exe",
+        "sha256": "9d043240f022855d67a521eb5b3d06ec72d4ef9dc49771c467eff7666ff5f237"
+      }
+    },
+    "builds": [
+      {
+        "command": [
+          "cargo",
+          "build",
+          "--locked",
+          "--release",
+          "--manifest-path",
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff\\Cargo.toml",
+          "-p",
+          "bidiff-cli"
+        ],
+        "cwd": "C:\\dev\\cpp\\weld-benchmark",
+        "environment_overrides": {},
+        "started_utc": "2026-12-24T00:02:26.526561+00:00",
+        "elapsed_s": 46.76262809999753,
+        "cpu_s": 0.015625,
+        "user_s": 0.015625,
+        "sys_s": 0.0,
+        "launcher_elapsed_s": 46.76262809999753,
+        "resource_runner": null,
+        "faults": {
+          "total": 3384
+        },
+        "context_switches": {},
+        "io": {
+          "read_ops": 2,
+          "write_ops": 0,
+          "read_bytes": 100,
+          "write_bytes": 0
+        },
+        "peak_bytes": 12267520,
+        "measurement": "command-line",
+        "stdout": "",
+        "stderr": "   Compiling getrandom v0.4.3\n   Compiling cfg-if v1.0.5\n   Compiling shlex v2.0.1\n   Compiling find-msvc-tools v0.1.15\n   Compiling proc-macro2 v1.0.107\n   Compiling quote v1.0.47\n   Compiling unicode-ident v1.0.27\n   Compiling windows-link v0.2.1\n   Compiling crossbeam-utils v0.8.23\n   Compiling crossbeam-epoch v0.9.21\n   Compiling pkg-config v0.3.34\n   Compiling once_cell v1.21.4\n   Compiling rayon-core v1.13.0\n   Compiling crossbeam-deque v0.8.8\n   Compiling utf8parse v0.2.2\n   Compiling anstyle v1.0.14\n   Compiling zstd-safe v8.3.0\n   Compiling once_cell_polyfill v1.70.2\n   Compiling windows-sys v0.61.2\n   Compiling is_terminal_polyfill v1.70.2\n   Compiling pin-project-lite v0.2.17\n   Compiling anstyle-parse v1.0.0\n   Compiling colorchoice v1.0.5\n   Compiling fastrand v2.5.0\n   Compiling regex-syntax v0.8.11\n   Compiling clap_lex v1.1.1\n   Compiling tracing-core v0.1.36\n   Compiling strsim v0.11.1\n   Compiling either v1.19.0\n   Compiling mach-sys v0.5.4\n   Compiling log v0.4.35\n   Compiling lazy_static v1.5.1\n   Compiling libc v0.2.191\n   Compiling anyhow v1.0.104\n   Compiling constant_time_eq v0.4.2\n   Compiling cpufeatures v0.3.1\n   Compiling heck v0.5.0\n   Compiling arrayvec v0.7.8\n   Compiling sharded-slab v0.1.7\n   Compiling thread_local v1.1.10\n   Compiling integer-encoding v4.1.0\n   Compiling tracing-log v0.2.0\n   Compiling smallvec v1.16.5\n   Compiling memmap2 v0.9.12\n   Compiling jobserver v0.1.35\n   Compiling anstyle-query v1.1.5\n   Compiling anstyle-wincon v3.0.11\n   Compiling tempfile v3.27.0\n   Compiling nu-ansi-term v0.50.3\n   Compiling cc v1.11.2\n   Compiling anstream v1.0.0\n   Compiling syn v2.0.119\n   Compiling syn v3.0.10\n   Compiling regex-automata v0.4.18\n   Compiling clap_builder v4.6.7\n   Compiling rayon v1.12.0\n   Compiling zstd-sys v2.1.3+zstd.1.5.7\n   Compiling blake3 v1.8.7\n   Compiling libmimalloc-sys v0.1.49\n   Compiling matchers v0.2.0\n   Compiling clap_derive v4.6.7\n   Compiling tracing-attributes v0.1.31\n   Compiling tracing v0.1.44\n   Compiling clap v4.6.7\n   Compiling tracing-subscriber v0.3.23\n   Compiling mimalloc v0.1.52\n   Compiling zstd v0.14.4\n   Compiling bidiff v2.0.0-dev (C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff)\n   Compiling bidiff-cli v2.0.0-dev (C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff\\cli)\n    Finished `release` profile [optimized + debuginfo] target(s) in 46.69s\n"
+      },
+      {
+        "command": [
+          "cargo",
+          "build",
+          "--locked",
+          "--release",
+          "--manifest-path",
+          "C:\\dev\\cpp\\weld-benchmark\\bidiff\\Cargo.toml",
+          "--target-dir",
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\bidiff-driver"
+        ],
+        "cwd": "C:\\dev\\cpp\\weld-benchmark",
+        "environment_overrides": {},
+        "started_utc": "2026-12-24T00:03:13.289518+00:00",
+        "elapsed_s": 23.418133899976965,
+        "cpu_s": 0.015625,
+        "user_s": 0.015625,
+        "sys_s": 0.0,
+        "launcher_elapsed_s": 23.418133899976965,
+        "resource_runner": null,
+        "faults": {
+          "total": 3352
+        },
+        "context_switches": {},
+        "io": {
+          "read_ops": 2,
+          "write_ops": 0,
+          "read_bytes": 100,
+          "write_bytes": 0
+        },
+        "peak_bytes": 12292096,
+        "measurement": "command-line",
+        "stdout": "",
+        "stderr": "   Compiling getrandom v0.4.3\n   Compiling cfg-if v1.0.5\n   Compiling shlex v2.0.1\n   Compiling find-msvc-tools v0.1.15\n   Compiling crossbeam-utils v0.8.23\n   Compiling proc-macro2 v1.0.107\n   Compiling crossbeam-epoch v0.9.21\n   Compiling pkg-config v0.3.34\n   Compiling unicode-ident v1.0.27\n   Compiling quote v1.0.47\n   Compiling crossbeam-deque v0.8.8\n   Compiling rayon-core v1.13.0\n   Compiling zstd-safe v8.3.0\n   Compiling once_cell v1.21.4\n   Compiling windows-link v0.2.1\n   Compiling arrayvec v0.7.8\n   Compiling either v1.19.0\n   Compiling pin-project-lite v0.2.17\n   Compiling fastrand v2.5.0\n   Compiling windows-sys v0.61.2\n   Compiling cpufeatures v0.3.1\n   Compiling constant_time_eq v0.4.2\n   Compiling integer-encoding v4.1.0\n   Compiling tracing-core v0.1.36\n   Compiling memmap2 v0.9.12\n   Compiling jobserver v0.1.35\n   Compiling cc v1.11.2\n   Compiling tempfile v3.27.0\n   Compiling syn v2.0.119\n   Compiling rayon v1.12.0\n   Compiling zstd-sys v2.1.3+zstd.1.5.7\n   Compiling libmimalloc-sys v0.1.49\n   Compiling blake3 v1.8.7\n   Compiling tracing-attributes v0.1.31\n   Compiling tracing v0.1.44\n   Compiling mimalloc v0.1.52\n   Compiling zstd v0.14.4\n   Compiling bidiff v2.0.0-dev (https://github.com/divvun/bidiff?rev=1447c610101c53b48e56d5414fdf69d90bc74e91#1447c610)\n   Compiling weld-bidiff-bench v0.1.0 (C:\\dev\\cpp\\weld-benchmark\\bidiff)\n    Finished `release` profile [optimized + debuginfo] target(s) in 23.36s\n"
+      },
+      {
+        "command": [
+          "cmake",
+          "-S",
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3\\xdelta3",
+          "-B",
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build",
+          "-G",
+          "Ninja",
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DXD3_BUILD_TESTS=OFF",
+          "-DXD3_BUILD_LIB=OFF",
+          "-DXD3_LZMA_FETCH=ON",
+          "-DXD3_LZMA_TAG=9d0743bb9629e8a55ea7b1b40b981514a1f68408",
+          "-DXD3_BLAKE3_TAG=93a431c78a52d7ccf0f366f106467f5070e6075e"
+        ],
+        "cwd": "C:\\dev\\cpp\\weld-benchmark",
+        "environment_overrides": {},
+        "started_utc": "2026-12-24T00:03:39.890106+00:00",
+        "elapsed_s": 26.83485169999767,
+        "cpu_s": 4.21875,
+        "user_s": 0.515625,
+        "sys_s": 3.703125,
+        "launcher_elapsed_s": 26.83485169999767,
+        "resource_runner": null,
+        "faults": {
+          "total": 11105
+        },
+        "context_switches": {},
+        "io": {
+          "read_ops": 7457,
+          "write_ops": 1024,
+          "read_bytes": 6918882,
+          "write_bytes": 2786153
+        },
+        "peak_bytes": 31825920,
+        "measurement": "command-line",
+        "stdout": "-- The C compiler identification is MSVC 19.51.36260.0\n-- The CXX compiler identification is MSVC 19.51.36260.0\n-- Detecting C compiler ABI info\n-- Detecting C compiler ABI info - done\n-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped\n-- Detecting C compile features\n-- Detecting C compile features - done\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Looking for sys/types.h\n-- Looking for sys/types.h - found\n-- Looking for stdint.h\n-- Looking for stdint.h - found\n-- Looking for stddef.h\n-- Looking for stddef.h - found\n-- Check size of size_t\n-- Check size of size_t - done\n-- Check size of unsigned int\n-- Check size of unsigned int - done\n-- Check size of unsigned long\n-- Check size of unsigned long - done\n-- Check size of unsigned long long\n-- Check size of unsigned long long - done\n-- Performing Test HAVE___BUILTIN_BSWAPXX\n-- Performing Test HAVE___BUILTIN_BSWAPXX - Failed\n-- Looking for byteswap.h\n-- Looking for byteswap.h - not found\n-- Looking for sys/endian.h\n-- Looking for sys/endian.h - not found\n-- Looking for sys/byteorder.h\n-- Looking for sys/byteorder.h - not found\n-- Check if unaligned memory access should be used\n-- Check if unaligned memory access should be used - yes\n-- Performing Test HAVE___BUILTIN_ASSUME_ALIGNED\n-- Performing Test HAVE___BUILTIN_ASSUME_ALIGNED - Success\n-- Looking for clock_gettime\n-- Looking for clock_gettime - not found\n-- Looking for clock_gettime\n-- Looking for clock_gettime - not found\n-- Failed to find Gettext libintl (missing: Intl_LIBRARY Intl_INCLUDE_DIR) \n-- Could NOT find Gettext (missing: GETTEXT_MSGMERGE_EXECUTABLE GETTEXT_MSGFMT_EXECUTABLE) \n-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n-- Looking for pthread_create in pthreads\n-- Looking for pthread_create in pthreads - not found\n-- Looking for pthread_create in pthread\n-- Looking for pthread_create in pthread - not found\n-- Found Threads: TRUE\n-- Checking how to detect the number of available CPU cores\n-- Checking how to detect the amount of physical memory\n-- Performing Test HAVE_FUNC_ATTRIBUTE_CONSTRUCTOR\n-- Performing Test HAVE_FUNC_ATTRIBUTE_CONSTRUCTOR - Failed\n-- Looking for cpuid.h\n-- Looking for cpuid.h - not found\n-- Looking for immintrin.h\n-- Looking for immintrin.h - found\n-- Performing Test HAVE__MM_MOVEMASK_EPI8\n-- Performing Test HAVE__MM_MOVEMASK_EPI8 - Success\n-- Performing Test HAVE_USABLE_CLMUL\n-- Performing Test HAVE_USABLE_CLMUL - Success\n-- Performing Test HAVE_ARM64_CRC32\n-- Performing Test HAVE_ARM64_CRC32 - Failed\n-- Performing Test HAVE_LOONGARCH_CRC32\n-- Performing Test HAVE_LOONGARCH_CRC32 - Failed\n-- Looking for getopt_long\n-- Looking for getopt_long - not found\n-- Looking for cap_rights_limit\n-- Looking for cap_rights_limit - not found\n-- Looking for pledge\n-- Looking for pledge - not found\n-- Performing Test HAVE_LINUX_LANDLOCK\n-- Performing Test HAVE_LINUX_LANDLOCK - Failed\n-- xdelta3: liblzma fetched and statically linked (xz 9d0743bb9629e8a55ea7b1b40b981514a1f68408)\n-- xdelta3: liblzma secondary compression: ON\n-- Performing Test XD3_UNALIGNED_ACCESS_OK\n-- Performing Test XD3_UNALIGNED_ACCESS_OK - Success\n-- The ASM compiler identification is MSVC\n-- Found assembler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe\n-- BLAKE3 SIMD configuration: x64\n-- The ASM_MASM compiler identification is MSVC\n-- Found assembler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/ml64.exe\n-- \n * AMD64 assembly, The library uses hand written amd64 SIMD assembly.\n\n-- xdelta3: armor mode enabled (BLAKE3 93a431c78a52d7ccf0f366f106467f5070e6075e)\n-- Configuring done (26.6s)\n-- Generating done (0.2s)\n-- Build files have been written to: C:/dev/cpp/weld-benchmark/build/bench-deps/xdelta3-build\n",
+        "stderr": "CMake Warning (policy) at C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeDetermineASMCompiler.cmake:237 (cmake_policy):\n  Policy CMP0194 is not set: MSVC is not an assembler for language ASM.  Run\n  \"cmake --help-policy CMP0194\" for policy details.  Use the cmake_policy\n  command to set the policy and suppress this warning.\nCall Stack (most recent call first):\n  C:/dev/cpp/weld-benchmark/build/bench-deps/xdelta3-build/_deps/blake3-src/c/CMakeLists.txt:12 (project)\nThis warning is for project developers.  Use -Wno-author or -Wno-policy to\nsuppress it.\n\n"
+      },
+      {
+        "command": [
+          "cmake",
+          "--build",
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build",
+          "--target",
+          "xdelta3"
+        ],
+        "cwd": "C:\\dev\\cpp\\weld-benchmark",
+        "environment_overrides": {},
+        "started_utc": "2026-12-24T00:04:06.728995+00:00",
+        "elapsed_s": 5.958342799975071,
+        "cpu_s": 0.078125,
+        "user_s": 0.078125,
+        "sys_s": 0.0,
+        "launcher_elapsed_s": 5.958342799975071,
+        "resource_runner": null,
+        "faults": {
+          "total": 3870
+        },
+        "context_switches": {},
+        "io": {
+          "read_ops": 10,
+          "write_ops": 0,
+          "read_bytes": 34180,
+          "write_bytes": 0
+        },
+        "peak_bytes": 15253504,
+        "measurement": "command-line",
+        "stdout": "[1/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\vli_size.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[2/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\hardware_physmem.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[3/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\hardware_cputhreads.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[4/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\stream_flags_common.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[5/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\block_util.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[6/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\block_buffer_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[7/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\check\\crc32_fast.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[8/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\easy_preset.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[9/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\block_header_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[10/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\easy_buffer_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[11/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\check\\check.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[12/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\alone_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[13/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\common.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[14/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\outqueue.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[15/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\filter_common.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[16/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\block_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[17/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\check\\crc64_fast.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[18/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\string_conversion.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[19/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\index.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[20/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\common\\tuklib_physmem.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[21/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\common\\tuklib_cpucores.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[22/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\easy_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[23/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\check\\sha256.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[24/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\filter_flags_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[25/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\filter_buffer_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[26/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\stream_buffer_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[27/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\stream_flags_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[28/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lz\\lz_encoder_mf.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[29/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lzma\\fastpos_table.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[30/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lzma\\lzma_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[31/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\easy_encoder_memusage.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[32/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\simple_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[33/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\index_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[34/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\vli_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[35/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\filter_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[36/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\stream_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[37/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\stream_encoder_mt.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[38/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lz\\lz_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[39/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lzma\\lzma_encoder_optimum_fast.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[40/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lzma\\lzma_encoder_optimum_normal.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[41/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\rangecoder\\price_table.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[42/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\delta\\delta_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[43/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lzma\\lzma2_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[44/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\auto_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[45/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\block_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[46/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\easy_decoder_memusage.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[47/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\filter_buffer_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[48/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\filter_flags_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[49/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\simple_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[50/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\vli_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[51/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\block_buffer_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[52/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\index_hash.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[53/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\alone_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[54/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\stream_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[55/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\block_header_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[56/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\index_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[57/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lz\\lz_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[58/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\file_info.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[59/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\stream_flags_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[60/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\stream_buffer_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[61/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\filter_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[62/90] Building ASM_MASM object _deps\\blake3-build\\CMakeFiles\\blake3.dir\\blake3_avx2_x86-64_windows_msvc.asm.obj\r\nMicrosoft (R) Macro Assembler (x64) Version 14.51.36260.0\r\nCopyright (C) Microsoft Corporation.  All rights reserved.\r\n\r\n Assembling: C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\_deps\\blake3-src\\c\\blake3_avx2_x86-64_windows_msvc.asm\r\n[63/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\delta\\delta_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[64/90] Building ASM_MASM object _deps\\blake3-build\\CMakeFiles\\blake3.dir\\blake3_avx512_x86-64_windows_msvc.asm.obj\r\nMicrosoft (R) Macro Assembler (x64) Version 14.51.36260.0\r\nCopyright (C) Microsoft Corporation.  All rights reserved.\r\n\r\n Assembling: C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\_deps\\blake3-src\\c\\blake3_avx512_x86-64_windows_msvc.asm\r\n[65/90] Building ASM_MASM object _deps\\blake3-build\\CMakeFiles\\blake3.dir\\blake3_sse2_x86-64_windows_msvc.asm.obj\r\nMicrosoft (R) Macro Assembler (x64) Version 14.51.36260.0\r\nCopyright (C) Microsoft Corporation.  All rights reserved.\r\n\r\n Assembling: C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\_deps\\blake3-src\\c\\blake3_sse2_x86-64_windows_msvc.asm\r\n[66/90] Building ASM_MASM object _deps\\blake3-build\\CMakeFiles\\blake3.dir\\blake3_sse41_x86-64_windows_msvc.asm.obj\r\nMicrosoft (R) Macro Assembler (x64) Version 14.51.36260.0\r\nCopyright (C) Microsoft Corporation.  All rights reserved.\r\n\r\n Assembling: C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\xdelta3-build\\_deps\\blake3-src\\c\\blake3_sse41_x86-64_windows_msvc.asm\r\n[67/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\delta\\delta_common.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[68/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\powerpc.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[69/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\x86.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[70/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\armthumb.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[71/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\sparc.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[72/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lzma\\lzma2_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[73/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lzma\\lzma_encoder_presets.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[74/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\microlzma_encoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[75/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\lzip_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[76/90] Building C object _deps\\blake3-build\\CMakeFiles\\blake3.dir\\blake3_dispatch.c.obj\r\n[77/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\arm64.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[78/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\arm.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[79/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\simple_coder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[80/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\ia64.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[81/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\simple\\riscv.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[82/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\microlzma_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[83/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\common\\stream_decoder_mt.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[84/90] Building C object _deps\\blake3-build\\CMakeFiles\\blake3.dir\\blake3.c.obj\r\n[85/90] Building C object _deps\\liblzma-build\\CMakeFiles\\liblzma.dir\\src\\liblzma\\lzma\\lzma_decoder.c.obj\r\ncl : Command line warning D9025 : overriding '/W3' with '/W4'\n[86/90] Building C object CMakeFiles\\xdelta3.dir\\xdelta3.c.obj\r\n[87/90] Linking C static library _deps\\liblzma-build\\lzma.lib\r\n[88/90] Building C object _deps\\blake3-build\\CMakeFiles\\blake3.dir\\blake3_portable.c.obj\r\n[89/90] Linking C static library _deps\\blake3-build\\blake3.lib\r\n[90/90] Linking C executable xdelta3.exe\r\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "cmake",
+          "-S",
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-src",
+          "-B",
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build",
+          "-G",
+          "Ninja",
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DHDIFF_SRC=C:/dev/cpp/weld-benchmark/build/bench-deps/hdiffpatch",
+          "-DLZMA_SRC=C:/dev/cpp/weld-benchmark/build/bench-deps/lzma"
+        ],
+        "cwd": "C:\\dev\\cpp\\weld-benchmark",
+        "environment_overrides": {},
+        "started_utc": "2026-12-24T00:04:18.674808+00:00",
+        "elapsed_s": 3.53918290004367,
+        "cpu_s": 0.984375,
+        "user_s": 0.15625,
+        "sys_s": 0.828125,
+        "launcher_elapsed_s": 3.53918290004367,
+        "resource_runner": null,
+        "faults": {
+          "total": 6760
+        },
+        "context_switches": {},
+        "io": {
+          "read_ops": 1430,
+          "write_ops": 235,
+          "read_bytes": 1842098,
+          "write_bytes": 731121
+        },
+        "peak_bytes": 23089152,
+        "measurement": "command-line",
+        "stdout": "-- The C compiler identification is MSVC 19.51.36260.0\n-- The CXX compiler identification is MSVC 19.51.36260.0\n-- Detecting C compiler ABI info\n-- Detecting C compiler ABI info - done\n-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped\n-- Detecting C compile features\n-- Detecting C compile features - done\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n-- Looking for pthread_create in pthreads\n-- Looking for pthread_create in pthreads - not found\n-- Looking for pthread_create in pthread\n-- Looking for pthread_create in pthread - not found\n-- Found Threads: TRUE\n-- Configuring done (3.3s)\n-- Generating done (0.1s)\n-- Build files have been written to: C:/dev/cpp/weld-benchmark/build/bench-deps/hdiffz-lzma2-build\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "cmake",
+          "--build",
+          "C:\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffz-lzma2-build"
+        ],
+        "cwd": "C:\\dev\\cpp\\weld-benchmark",
+        "environment_overrides": {},
+        "started_utc": "2026-12-24T00:04:22.218742+00:00",
+        "elapsed_s": 3.8688273999723606,
+        "cpu_s": 0.03125,
+        "user_s": 0.0,
+        "sys_s": 0.03125,
+        "launcher_elapsed_s": 3.8688273999723606,
+        "resource_runner": null,
+        "faults": {
+          "total": 3841
+        },
+        "context_switches": {},
+        "io": {
+          "read_ops": 6,
+          "write_ops": 0,
+          "read_bytes": 16759,
+          "write_bytes": 0
+        },
+        "peak_bytes": 15187968,
+        "measurement": "command-line",
+        "stdout": "[1/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\limit_mem_diff\\adler_roll.c.obj\r\n[2/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\7zStream.c.obj\r\n[3/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_hpatch_mt.c.obj\r\n[4/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_hcache_old_mt.c.obj\r\n[5/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_hinput_mt.c.obj\r\n[6/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\Lzma2Dec.c.obj\r\n[7/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_houtput_mt.c.obj\r\n[8/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\hpatch_mt.c.obj\r\n[9/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_hcache_window_old_mt.c.obj\r\n[10/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatchLite\\hpatch_lite.c.obj\r\n[11/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\LzmaDec.c.obj\r\n[12/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\patch.c.obj\r\n[13/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libParallel\\parallel_import_c.c.obj\r\n[14/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\CpuArch.c.obj\r\n[15/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\Lzma2DecMt.c.obj\r\n[16/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\Alloc.c.obj\r\n[17/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\MtDec.c.obj\r\n[18/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\Threads.c.obj\r\n[19/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\LzFindOpt.c.obj\r\n[20/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libParallel\\parallel_channel.cpp.obj\r\n[21/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\LzFind.c.obj\r\n[22/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\compress_detect.cpp.obj\r\n[23/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\hpatchz.c.obj\r\n[24/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\hdiffz_import_patch.c.obj\r\n[25/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\bytes_rle.cpp.obj\r\n[26/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\limit_mem_diff\\adler_roll.c.obj\r\n[27/61] Building C object CMakeFiles\\hpatchz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\file_for_patch.c.obj\r\n[28/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\compress_parallel.cpp.obj\r\n[29/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_hcache_old_mt.c.obj\r\n[30/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_hinput_mt.c.obj\r\n[31/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_houtput_mt.c.obj\r\n[32/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_hpatch_mt.c.obj\r\n[33/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\_hcache_window_old_mt.c.obj\r\n[34/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\Lzma2Dec.c.obj\r\n[35/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\7zStream.c.obj\r\n[36/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\hpatch_mt\\hpatch_mt.c.obj\r\n[37/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\Lzma2Enc.c.obj\r\n[38/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HPatch\\patch.c.obj\r\n[39/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\MtCoder.c.obj\r\n[40/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libParallel\\parallel_import_c.c.obj\r\n[41/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\CpuArch.c.obj\r\n[42/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\LzmaDec.c.obj\r\n[43/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\limit_mem_diff\\stream_serialize.cpp.obj\r\n[44/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\window_diff\\covers_range.cpp.obj\r\n[45/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\Lzma2DecMt.c.obj\r\n[46/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\MtDec.c.obj\r\n[47/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\LzFindMt.c.obj\r\n[48/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\suffix_string.cpp.obj\r\n[49/61] Linking C executable hpatchz-lzma2.exe\r\n[50/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\window_diff\\window_matcher.cpp.obj\r\n[51/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\file_for_patch.c.obj\r\n[52/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\libdivsufsort\\divsufsort64.cpp.obj\r\n[53/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\Alloc.c.obj\r\n[54/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\Threads.c.obj\r\n[55/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\match_block.cpp.obj\r\n[56/61] Building C object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\lzma\\C\\LzmaEnc.c.obj\r\n[57/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\libdivsufsort\\divsufsort.cpp.obj\r\n[58/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\private_diff\\limit_mem_diff\\digest_matcher.cpp.obj\r\n[59/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\libHDiffPatch\\HDiff\\diff.cpp.obj\r\n[60/61] Building CXX object CMakeFiles\\hdiffz-lzma2.dir\\C_\\dev\\cpp\\weld-benchmark\\build\\bench-deps\\hdiffpatch\\hdiffz.cpp.obj\r\n[61/61] Linking CXX executable hdiffz-lzma2.exe\r\n",
+        "stderr": ""
+      }
+    ],
+    "toolchains": {
+      "cargo": {
+        "command": [
+          "cargo",
+          "--version"
+        ],
+        "exit": 0,
+        "output": "cargo 1.99.1 (5f94df478 2026-08-27)"
+      },
+      "rustc": {
+        "command": [
+          "rustc",
+          "--version",
+          "--verbose"
+        ],
+        "exit": 0,
+        "output": "rustc 1.99.1 (58cf8f9c3 2026-10-13)\nbinary: rustc\ncommit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67\ncommit-date: 2026-10-13\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.1\nLLVM version: 23.1.1"
+      },
+      "cmake": {
+        "command": [
+          "cmake",
+          "--version"
+        ],
+        "exit": 0,
+        "output": "cmake version 4.5.0\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake)."
+      }
+    },
+    "status": "complete",
+    "requested": {
+      "bidiff": {
+        "repository": "https://github.com/divvun/bidiff.git",
+        "revision": "1447c610101c53b48e56d5414fdf69d90bc74e91"
+      },
+      "xdelta3": {
+        "repository": "https://github.com/jmacd/xdelta.git",
+        "revision": "ea1ecfb50afc333a5f446ee7cf1cf697fd03ff2a",
+        "blake3_revision": "93a431c78a52d7ccf0f366f106467f5070e6075e",
+        "xz_revision": "9d0743bb9629e8a55ea7b1b40b981514a1f68408"
+      },
+      "hdiffz-lzma2": {}
+    }
+  },
+  "status": "complete",
+  "finished_utc": "2026-12-24T06:19:15.838772+00:00"
+}
