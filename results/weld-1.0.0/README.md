@@ -3,8 +3,9 @@
 The run behind the comparison in weld's README and its Performance page: every tool at its fast, standard and max
 profile (see Profiles in this repository's README) on 39 public pairs.
 
-- weld: commit `52b100dcc04dd96f5f655a752af19a9a52543f16`, the code of weld 1.0.0, built by this repository's
-  `msvc-release` preset (MSVC 19.51).
+- weld: commit `52b100dcc04dd96f5f655a752af19a9a52543f16`, built by this repository's `msvc-release` preset (MSVC
+  19.51). weld 1.0.0 is that commit plus documentation, CI and test changes and two build fixes for macOS, WebAssembly
+  and FreeBSD, which leave its patches the same.
 - This repository: commit `963f5ecd64d959fb07b2b989c6acae1bc5bb2f04`, clean.
 - Machine: Lenovo Yoga Pro 7 laptop, AMD Ryzen AI 9 365 (10 cores, 20 threads), 32 GB of LPDDR5X-7500 RAM, NVMe SSD,
   Windows 11, on mains power in the Best performance power mode, otherwise idle.
